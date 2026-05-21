@@ -1,0 +1,25 @@
+# Env
+.env
+
+# Venv
+venv/
+
+# ChromaDB data (persistant local, pas versionné)
+data/
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# PID
+server.pid
+
+# IDE
+.vscode/
+.idea/
